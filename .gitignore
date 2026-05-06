@@ -1,10 +1,18 @@
+# Virtual environemnts
+.venv/
+myenv/
+venv/
+env/
+
+# Packaging artifacts
+*.egg-info/
+
+
 __pycache__/
 .pytest_cache/
-experiments/
-Introduction/
-myenv/
-.vscode/
 
+# Misc
 *.log
+.vscode/
 notes.md
 journal.md
