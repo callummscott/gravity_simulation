@@ -17,7 +17,7 @@ source .venv/bin/activate    # on Windows: .venv\Scripts\activate
 pip install -e .
 ```
 
-To include test dependencies, use `pip install -e ".[test]"` instead.
+To include test dependencies, use `pip install --group test` instead.
 
 Requires Python 3.12 or newer.
 
