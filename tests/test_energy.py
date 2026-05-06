@@ -2,8 +2,8 @@ import pytest
 from copy import deepcopy
 from numpy.linalg import norm
 
-from src.energy import calculate_kinetic_energy_of_particles, calculate_potential_energy_of_particles, calculate_total_energy_of_particles
-from src.motion_calcs import simulate_timestep
+from gravity_simulation.energy import calculate_kinetic_energy_of_particles, calculate_potential_energy_of_particles, calculate_total_energy_of_particles
+from gravity_simulation.motion_calcs import simulate_timestep
 
 
 @pytest.fixture

@@ -1,6 +1,6 @@
 import pytest
 from numpy.linalg import norm
-from src.particle_setup import get_initial_random_particle_attributes
+from gravity_simulation.particle_setup import get_initial_random_particle_attributes
 
 
 @pytest.fixture(params=[1, 4542243, 54254543452, 8127743453232155])

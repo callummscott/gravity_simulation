@@ -1,24 +1,33 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
+
 [project]
-name = "gravity_simulation"
-description = "3D gravity simulation in Python"
-authors = [{name = "Callum Scott", email="callummscott@yahoo.co.uk"}]
+name = "gravity-simulation"
 version = "1.1.0"
-requires-python = ">= 3.14"
+authors = [{name = "Callum Scott", email = "callummscott@yahoo.co.uk"}]
+description = "3D gravity simulation in Python"
 readme = "README.md"
+requires-python = ">= 3.12"
 dependencies = [
     "matplotlib>=3.10",
     "numpy>=2.4",
     "PyYAML>=6.0"
 ]
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics"
+]
 license = "MIT"
-license-files = ["LICENSE.md"]
+license-files = ["LICENSE"]
+keywords = ["gravity", "physics", "simulation", "python", "3D", "matplotlib", "n-body"]
 
-[project.optional-dependencies]
+
+[project.urls]
+Homepage = "https://github.com/callummscott/gravity_simulation/"
+Issues = "https://github.com/callummscott/gravity_simulation/issues"
+
+
+[dependency-groups]
 test = ["pytest>=9.0"]
-
-[tool.setuptools.packages.find]
-where = ["src"]

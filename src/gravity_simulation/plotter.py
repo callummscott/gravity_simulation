@@ -2,8 +2,8 @@
 
 import matplotlib.pyplot as plt
 
-from src.data_types import PositionLog, Particles
-from src.classes.config import Config
+from gravity_simulation.data_types import PositionLog, Particles
+from gravity_simulation.classes.config import Config
 
 
 def log_positions(particles: Particles, position_log: PositionLog) -> None:

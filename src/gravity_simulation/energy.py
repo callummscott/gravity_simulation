@@ -3,10 +3,10 @@
 from numpy import float64
 from numpy.linalg import norm
 
-from src.classes.config import Config
-from src.motion_calcs import Particles
-from src.permutations import ordered_pairs_permutations
-from src.data_types import IdPairVectorDict, IdPairFloatDict
+from gravity_simulation.classes.config import Config
+from gravity_simulation.motion_calcs import Particles
+from gravity_simulation.permutations import ordered_pairs_permutations
+from gravity_simulation.data_types import IdPairVectorDict, IdPairFloatDict
 
 
 def get_displacements_and_distances(particles: Particles) -> tuple[IdPairVectorDict, IdPairFloatDict]:

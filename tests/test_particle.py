@@ -1,7 +1,7 @@
 import pytest
 from numpy import array, array_equal
 
-from src.classes.particle import Particle
+from gravity_simulation.classes.particle import Particle
 
 class TestParticle:
     @pytest.mark.parametrize("id, mass, pos, vel", [(10, 123, [1,-2,3], [-0.1,0.2,-0.3])])
