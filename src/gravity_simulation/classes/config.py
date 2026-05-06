@@ -7,7 +7,7 @@ from logging import getLogger, basicConfig, INFO
 class Config:
     """ Class containing useful values and accessing user-defined variables """
 
-    def __init__(self, config_filename : str = ".config/config.yaml", output_filename: str = "sim.log") -> None:
+    def __init__(self, config_filename : str = "config.yaml", output_filename: str = "sim.log") -> None:
         
         with open(config_filename, 'r') as config_file:
             config = safe_load(config_file)

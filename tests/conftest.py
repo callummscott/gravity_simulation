@@ -1,11 +1,11 @@
 import pytest
 from numpy import array, ndarray
 from logging import getLogger, basicConfig, INFO
-from src.motion_calcs import initialise_particles
+from gravity_simulation.motion_calcs import initialise_particles
 
 
 class Particle:
-    def __init__(self, id: int, mass: float, position: ndarray, velocity: ndarray, acceleration=None) -> None:
+    def __init__(self, id: int, mass: float, position: ndarray, velocity: ndarray, acceleration: float | None = None) -> None:
         self.id = id
         self.mass = mass
         self.position = array(position)

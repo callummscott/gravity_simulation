@@ -4,9 +4,9 @@ import numpy.random as random
 from numpy.linalg import norm
 from numpy import array
 
-from src.data_types import Particles
-from src.classes.config import Config
-from src.classes.particle import Particle
+from gravity_simulation.data_types import Particles
+from gravity_simulation.classes.config import Config
+from gravity_simulation.classes.particle import Particle
 
 
 def get_initial_random_particle_attributes(seed: int, config_object: Config) -> tuple:

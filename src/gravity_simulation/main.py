@@ -1,11 +1,11 @@
 """ Module for executing n-body gravity simulation and plotting its results in 3D. """
 
 
-from src.classes.config import Config
-from src.energy import print_gravitational_boundedness
-from src.plotter import log_positions, plot_logs
-from src.motion_calcs import initialise_particles, simulate_timestep
-from src.particle_setup import get_configured_particles
+from gravity_simulation.classes.config import Config
+from gravity_simulation.energy import print_gravitational_boundedness
+from gravity_simulation.plotter import log_positions, plot_logs
+from gravity_simulation.motion_calcs import initialise_particles, simulate_timestep
+from gravity_simulation.particle_setup import get_configured_particles
 
 
 def main() -> None:
@@ -27,7 +27,3 @@ def main() -> None:
             position_logs = log_positions(particles, position_logs)
     
     plot_logs(position_logs, CFG)
-
-
-if __name__ == "__main__":
-    main()

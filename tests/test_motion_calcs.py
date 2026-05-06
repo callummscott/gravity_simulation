@@ -2,9 +2,9 @@ import pytest
 from copy import deepcopy
 from numpy.linalg import norm 
 
-from src.classes.particle import Particle
-from src.particle_setup import get_configured_particles
-from src.motion_calcs import initialise_particles, simulate_timestep
+from gravity_simulation.classes.particle import Particle
+from gravity_simulation.particle_setup import get_configured_particles
+from gravity_simulation.motion_calcs import initialise_particles, simulate_timestep
 
 
 @pytest.fixture

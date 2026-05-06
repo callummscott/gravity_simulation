@@ -3,11 +3,11 @@
 from numpy import ndarray, zeros
 from copy import deepcopy
 
-from src.classes.config import Config
-from src.classes.particle import Particle
-from src.permutations import all_chosen_and_others
-from src.collision_handler import get_disp_dist_and_handle_collisions
-from src.data_types import Particles, IdPairVectorDict, IdPairFloatDict
+from gravity_simulation.classes.config import Config
+from gravity_simulation.classes.particle import Particle
+from gravity_simulation.permutations import all_chosen_and_others
+from gravity_simulation.collision_handler import get_disp_dist_and_handle_collisions
+from gravity_simulation.data_types import Particles, IdPairVectorDict, IdPairFloatDict
 
 
 def calc_accel_of_chosen(chosen: Particle, others: Particles, displacements: IdPairVectorDict, distances: IdPairFloatDict, config_object: Config) -> ndarray:

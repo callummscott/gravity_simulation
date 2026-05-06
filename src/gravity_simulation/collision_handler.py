@@ -3,9 +3,9 @@
 from numpy import zeros
 from numpy.linalg import norm
 
-from src.classes.config import Config
-from src.data_types import Particles, IdCollection, IdPairVectorDict, IdPairFloatDict
-from src.permutations import ordered_pairs_permutations, get_others
+from gravity_simulation.classes.config import Config
+from gravity_simulation.data_types import Particles, IdCollection, IdPairVectorDict, IdPairFloatDict
+from gravity_simulation.permutations import ordered_pairs_permutations, get_others
 
 
 def collision_pairs_finder(distances: IdPairFloatDict, ordered_pairs: list[tuple], config_object: Config) -> IdCollection:
